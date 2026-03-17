@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejas Rajput - Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Tejas.<span>dev</span></a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Dark Mode Toggle -->
+                <i class="fa-solid fa-moon change-theme" id="theme-button"></i>
+                <!-- Mobile Menu Toggle -->
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- HOME SECTION -->
+        <section class="home section" id="home">
+            <div class="container home-container grid">
+                <div class="home-data">
+                    <span class="home-greeting">Hello, I'm</span>
+                    <h1 class="home-title">Tejas Rajput</h1>
+                    <h3 class="home-subtitle">BTech IT Student | Web Developer | Problem Solver</h3>
+                    <p class="home-description">
+                        Passionate about building modern web applications, learning new technologies, and crafting
+                        elegant solutions to complex problems.
+                    </p>
+                    <div class="home-buttons">
+                        <a href="#contact" class="btn btn-primary">Contact Me <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                        <!-- Placeholder for Resume download -->
+                        <a href="Tejas_Rajput_Resume.pdf" class="btn btn-outline" download>Download CV <i
+                                class="fa-solid fa-download"></i></a>
+                    </div>
+                </div>
+
+                <div class="home-img-wrapper">
+                    <!-- Placeholder generic image or shape since we don't have a photo -->
+                    <div class="home-shape">
+                        <div class="home-img-inner">
+                            <i class="fa-solid fa-laptop-code shape-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about section" id="about">
+            <h2 class="section-title">About Me</h2>
+            <span class="section-subtitle">My Introduction</span>
+
+            <div class="container about-container grid">
+                <div class="about-data">
+                    <p class="about-description">
+                        I am currently pursuing my BTech in Information Technology. I have a strong foundation in
+                        full-stack development, APIs, and software systems. My journey started with a Diploma in
+                        Computer Science, and I'm dedicated to continuously enhancing my skills.
+                    </p>
+
+                    <div class="about-info grid">
+                        <div class="about-box">
+                            <i class="fa-solid fa-graduation-cap about-icon"></i>
+                            <h3 class="about-title">Education</h3>
+                            <span class="about-subtitle">BTech IT (2024–2027)</span>
+                        </div>
+                        <div class="about-box">
+                            <i class="fa-solid fa-award about-icon"></i>
+                            <h3 class="about-title">Diploma</h3>
+                            <span class="about-subtitle">Computer Science (74.49%)</span>
+                        </div>
+                        <div class="about-box">
+                            <i class="fa-solid fa-code about-icon"></i>
+                            <h3 class="about-title">Interests</h3>
+                            <span class="about-subtitle">Full-Stack, APIs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="skills section" id="skills">
+            <h2 class="section-title">Technical Skills</h2>
+            <span class="section-subtitle">My technical proficiency</span>
+
+            <div class="container skills-container grid">
+
+                <!-- Programming -->
+                <div class="skills-card">
+                    <div class="skills-header">
+                        <i class="fa-solid fa-terminal skills-icon"></i>
+                        <h3 class="skills-title">Programming</h3>
+                    </div>
+                    <ul class="skills-list">
+                        <li class="skills-item"><i class="fa-brands fa-java skills-item-icon"></i> Java</li>
+                        <li class="skills-item"><i class="fa-solid fa-code skills-item-icon"></i> Advanced Java</li>
+                        <li class="skills-item"><i class="fa-brands fa-python skills-item-icon"></i> Python</li>
+                    </ul>
+                </div>
+
+                <!-- Web -->
+                <div class="skills-card">
+                    <div class="skills-header">
+                        <i class="fa-solid fa-globe skills-icon"></i>
+                        <h3 class="skills-title">Web</h3>
+                    </div>
+                    <ul class="skills-list">
+                        <li class="skills-item"><i class="fa-brands fa-html5 skills-item-icon"></i> HTML & CSS</li>
+                        <li class="skills-item"><i class="fa-brands fa-js skills-item-icon"></i> JavaScript</li>
+                        <li class="skills-item"><i class="fa-brands fa-php skills-item-icon"></i> PHP</li>
+                    </ul>
+                </div>
+
+                <!-- Backend -->
+                <div class="skills-card">
+                    <div class="skills-header">
+                        <i class="fa-solid fa-server skills-icon"></i>
+                        <h3 class="skills-title">Backend</h3>
+                    </div>
+                    <ul class="skills-list">
+                        <li class="skills-item"><i class="fa-brands fa-node-js skills-item-icon"></i> Node.js</li>
+                        <li class="skills-item"><i class="fa-solid fa-cubes skills-item-icon"></i> Express.js</li>
+                    </ul>
+                </div>
+
+                <!-- Database -->
+                <div class="skills-card">
+                    <div class="skills-header">
+                        <i class="fa-solid fa-database skills-icon"></i>
+                        <h3 class="skills-title">Database</h3>
+                    </div>
+                    <ul class="skills-list">
+                        <li class="skills-item"><i class="fa-solid fa-table skills-item-icon"></i> MySQL</li>
+                        <li class="skills-item"><i class="fa-solid fa-leaf skills-item-icon"></i> MongoDB</li>
+                    </ul>
+                </div>
+
+                <!-- Tools -->
+                <div class="skills-card">
+                    <div class="skills-header">
+                        <i class="fa-solid fa-wrench skills-icon"></i>
+                        <h3 class="skills-title">Tools</h3>
+                    </div>
+                    <ul class="skills-list">
+                        <li class="skills-item"><i class="fa-brands fa-github skills-item-icon"></i> GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects section" id="projects">
+            <h2 class="section-title">Projects</h2>
+            <span class="section-subtitle">My recent work</span>
+
+            <div class="container projects-container grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Online File Sharing System</h3>
+                        <p class="project-description">A secure file sharing application that allows users to upload,
+                            manage, and share files easily.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <a href="#" class="project-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Language Learning Chatbot</h3>
+                        <p class="project-description">An interactive chatbot designed to help users learn new languages
+                            through conversation practice.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML/CSS/JS</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <a href="#" class="project-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Patient Management System</h3>
+                        <p class="project-description">A robust system for clinics to manage patient records,
+                            appointments, and medical history.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <a href="#" class="project-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE / INTERNSHIP SECTION -->
+        <section class="experience section" id="experience">
+            <h2 class="section-title">Experience & Credentials</h2>
+            <span class="section-subtitle">My professional journey</span>
+
+            <div class="container exp-container grid">
+                <!-- Internship -->
+                <div class="exp-column">
+                    <h3 class="exp-column-title"><i class="fa-solid fa-briefcase"></i> Internship</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <h4 class="timeline-title">Web Developer Trainee</h4>
+                            <span class="timeline-subtitle">NPIT Solutions, Nashik</span>
+                            <p class="timeline-text">Worked extensively on UI development, backend integration, and
+                                rigorous testing of web applications.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications & Achievements -->
+                <div class="exp-column">
+                    <h3 class="exp-column-title"><i class="fa-solid fa-certificate"></i> Certifications & Achievements
+                    </h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <h4 class="timeline-title">Certifications</h4>
+                            <ul class="bullet-list">
+                                <li>Deloitte Data Analytics Simulation</li>
+                                <li>Python Image Processing Projects</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <h4 class="timeline-title">Achievements</h4>
+                            <ul class="bullet-list">
+                                <li>Successfully completed industrial training.</li>
+                                <li>Active participation in technical events and workshops.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section" id="contact">
+            <h2 class="section-title">Get In Touch</h2>
+            <span class="section-subtitle">Contact me</span>
+
+            <div class="container contact-container grid">
+                <div class="contact-info">
+                    <h3 class="contact-title">Let's connect</h3>
+                    <p class="contact-text">Feel free to reach out for collaborations or just a friendly chat.</p>
+
+                    <div class="contact-cards">
+                        <!-- Email -->
+                        <a href="rajputtejas951@gmail.com" class="contact-card" target="_blank">
+                            <i class="fa-regular fa-envelope contact-card-icon"></i>
+                            <h4 class="contact-card-title">Email</h4>
+                            <span class="contact-card-data">tejas@example.com</span>
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/tejas-rajput-39667a325" class="contact-card"
+                            target="_blank">
+                            <i class="fa-brands fa-linkedin contact-card-icon"></i>
+                            <h4 class="contact-card-title">LinkedIn</h4>
+                            <span class="contact-card-data">Tejas Rajput</span>
+                        </a>
+
+                        <!-- GitHub -->
+                        <a href="#" class="contact-card" target="_blank">
+                            <i class="fa-brands fa-github contact-card-icon"></i>
+                            <h4 class="contact-card-title">GitHub</h4>
+                            <span class="contact-card-data">tejas-github</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Simple Contact Form purely for visuals in this context -->
+                <div class="contact-form-wrapper">
+                    <form action="" class="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="Insert your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" class="form-input" placeholder="Insert your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="project" class="form-label">Message</label>
+                            <textarea id="project" cols="30" rows="6" class="form-input"
+                                placeholder="Write your message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message <i
+                                class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <h2 class="footer-title">Tejas Rajput</h2>
+
+            <ul class="footer-list">
+                <li><a href="#about" class="footer-link">About</a></li>
+                <li><a href="#projects" class="footer-link">Projects</a></li>
+                <li><a href="#skills" class="footer-link">Skills</a></li>
+            </ul>
+
+            <div class="footer-social">
+                <a href="#" target="_blank" class="footer-social-link"><i class="fa-brands fa-github"></i></a>
+                <a href="#" target="_blank" class="footer-social-link"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+
+            <span class="footer-copy">&#169; Tejas Rajput. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <!-- Scroll Up Button -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="fa-solid fa-arrow-up scrollup-icon"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
